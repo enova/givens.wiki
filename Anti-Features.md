@@ -1,4 +1,4 @@
-these are examples of feature ideas that will not be added, and the reasons why (including recommended alternatives)
+these are examples of feature ideas that **will not** be added, and the reasons why (including recommended alternatives)
 
 ## Multiple Declaration Modes
 
